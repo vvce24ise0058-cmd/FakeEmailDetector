@@ -27,7 +27,7 @@ pipeline {
 
         stage('Build Docker image') {
             steps {
-                bat 'docker build -t fake-email-detector:latest .'
+                bat '"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t fake-email-detector:latest .'
             }
         }
     }
