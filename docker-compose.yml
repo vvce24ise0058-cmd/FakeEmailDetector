@@ -1,0 +1,11 @@
+services:
+  fake-email-detector:
+    build: .
+    container_name: fake-email-detector
+    ports:
+      - "5000:5000"
+    volumes:
+      - email_data:/app/data
+    restart: unless-stopped
+volumes:
+  email_data:
